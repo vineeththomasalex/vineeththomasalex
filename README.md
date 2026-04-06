@@ -31,6 +31,31 @@ Specialties:     Windows SDK · Dev Tools · Distribution & Delivery · Windows 
 
 ### 📌 Featured Projects
 
+#### 🎤 AI-Powered Tools
+
+| Project | Description | Tech |
+|---------|-------------|------|
+| [**System Design Interviewer**](https://github.com/vineeththomasalex/system-design-interviewer) | AI mock interviewer for system design practice — real-time voice via Gemini Live API, YAML-driven diagrams, canvas monitoring, 10 question templates, structured scoring & reports | React · TypeScript · Gemini Live API · Web Audio |
+
+#### 🛠️ Developer Tools & Utilities
+
+| Project | Description | Tech |
+|---------|-------------|------|
+| [**Architecture Diagrammer**](https://github.com/vineeththomasalex/architecture-diagrammer) | YAML-to-diagram tool with 20 node types, draggable nodes, pen/laser drawing, auto-layout, themes & SVG export | React · TypeScript · SVG · CodeMirror |
+| [**Binary Explorer**](https://github.com/vineeththomasalex/binary-explorer) | Drop in a PE/ELF binary — inspect headers, imports, exports, sections, hex dump & strings. All client-side | React · TypeScript · DataView/ArrayBuffer |
+| [**JSON Swiss Army Knife**](https://github.com/vineeththomasalex/json-swiss-army-knife) | Format, validate, diff, convert (JSON↔YAML↔CSV), and generate TypeScript interfaces from JSON | React · TypeScript · js-yaml |
+| [**CRON Visualizer**](https://github.com/vineeththomasalex/cron-visualizer) | Parse cron expressions into plain English, see next runs, and visualize schedules on a calendar | React · TypeScript · Custom Parser |
+
+#### 📊 Decision & Planning Tools
+
+| Project | Description | Tech |
+|---------|-------------|------|
+| [**Decision Matrix**](https://github.com/vineeththomasalex/decision-matrix) | Weighted scoring tool for comparing options — shareable via URL, exportable as Markdown | React · TypeScript · URL State |
+| [**Meeting Cost Calculator**](https://github.com/vineeththomasalex/meeting-cost-calculator) | Real-time meeting cost ticker with role-based rates, fun stats, and meeting history | React · TypeScript · localStorage |
+| [**Incident Timeline Builder**](https://github.com/vineeththomasalex/incident-timeline-builder) | Build visual postmortem timelines with severity coding, drag-and-drop, templates & Markdown export | React · TypeScript · HTML5 DnD |
+
+#### 🔌 Extensions & Integrations
+
 | Project | Description | Tech |
 |---------|-------------|------|
 | [**ADOPagesExtension**](https://github.com/vineeththomasalex/ADOPagesExtension) | Chrome extension that renders HTML files in Azure DevOps repos as live webpages | Manifest V3 · AzDO REST API |
