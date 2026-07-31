@@ -42,6 +42,7 @@ Specialties:     Windows SDK · Dev Tools · Distribution & Delivery · Windows 
 | Project | Description | Tech |
 |---------|-------------|------|
 | [**Architecture Diagrammer**](https://github.com/vineeththomasalex/architecture-diagrammer) | YAML-to-diagram tool with 20 node types, draggable nodes, pen/laser drawing, auto-layout, themes & SVG export | React · TypeScript · SVG · CodeMirror |
+| [**DLL Visualizer**](https://github.com/vineeththomasalex/dll-visualizer) | Drop a Windows DLL and see the exact layout the loader builds in memory — colour-coded section map, explained PE headers, PDB symbols & live disassembly | React · TypeScript · PE/COFF · WebAssembly |
 | [**Binary Explorer**](https://github.com/vineeththomasalex/binary-explorer) | Drop in a PE/ELF binary — inspect headers, imports, exports, sections, hex dump & strings. All client-side | React · TypeScript · DataView/ArrayBuffer |
 | [**JSON Swiss Army Knife**](https://github.com/vineeththomasalex/json-swiss-army-knife) | Format, validate, diff, convert (JSON↔YAML↔CSV), and generate TypeScript interfaces from JSON | React · TypeScript · js-yaml |
 | [**CRON Visualizer**](https://github.com/vineeththomasalex/cron-visualizer) | Parse cron expressions into plain English, see next runs, and visualize schedules on a calendar | React · TypeScript · Custom Parser |
