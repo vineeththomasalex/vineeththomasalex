@@ -29,7 +29,34 @@ Practices:       TDD · API Design · Security Reviews · Migrations
 Specialties:     Windows SDK · Dev Tools · Distribution & Delivery · Windows Debugging
 ```
 
-### 📌 Featured Projects
+### ⭐ Featured — DLL Visualizer
+
+<p align="center">
+  <a href="https://vineeththomasalex.github.io/dll-visualizer/">
+    <img src="https://raw.githubusercontent.com/vineeththomasalex/dll-visualizer/main/screenshot.png" alt="DLL Visualizer — the memory map of a Windows DLL" width="100%"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://vineeththomasalex.github.io/dll-visualizer/"><img src="https://img.shields.io/badge/Live%20demo-6ea8fe?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo"/></a>
+  <a href="https://github.com/vineeththomasalex/dll-visualizer"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source"/></a>
+  <a href="https://github.com/vineeththomasalex/dll-visualizer/stargazers"><img src="https://img.shields.io/github/stars/vineeththomasalex/dll-visualizer?style=for-the-badge&color=57d9b4&labelColor=181717" alt="Stars"/></a>
+</p>
+
+**See inside a Windows binary — entirely in your browser.** Drop in a `.dll`, `.exe` or `.sys` and get the exact layout the Windows loader will build in memory. No upload, no server, no install.
+
+- 🗺️ **Memory map** — the image as one proportional, colour-coded block, with data-directory tables painted on top and a virtual ↔ file layout toggle
+- 📖 **Every header field explained** — DOS, Rich, COFF, optional header, all 16 data directories, load config, TLS and certificates, each with a plain-English note
+- 🔗 **Imports & exports** — grouped by module *and* by what they actually do: file I/O, registry, crypto, networking, ETW, NT native API
+- 🔣 **PDB symbols** — an MSF/PDB reader that runs in the browser and verifies the GUID + age against the image's debug record
+- ⚙️ **Live disassembly** — Capstone compiled to WebAssembly, seeded from the entry point, exports and your symbols
+- 🔀 **Compare two builds** — shared-scale layout ribbons, byte-level similarity, dependency and API churn, with breaking changes and mitigation regressions called out
+
+> Written from scratch against the PE/COFF specification — no binary-parsing dependency.
+
+---
+
+### 🧭 More Projects
 
 #### 🎤 AI-Powered Tools
 
@@ -42,7 +69,6 @@ Specialties:     Windows SDK · Dev Tools · Distribution & Delivery · Windows 
 | Project | Description | Tech |
 |---------|-------------|------|
 | [**Architecture Diagrammer**](https://github.com/vineeththomasalex/architecture-diagrammer) | YAML-to-diagram tool with 20 node types, draggable nodes, pen/laser drawing, auto-layout, themes & SVG export | React · TypeScript · SVG · CodeMirror |
-| [**DLL Visualizer**](https://github.com/vineeththomasalex/dll-visualizer) | Drop a Windows DLL and see the exact layout the loader builds in memory — colour-coded section map, explained PE headers, PDB symbols, live disassembly & build-to-build diff | React · TypeScript · PE/COFF · WebAssembly |
 | [**Binary Explorer**](https://github.com/vineeththomasalex/binary-explorer) | Drop in a PE/ELF binary — inspect headers, imports, exports, sections, hex dump & strings. All client-side | React · TypeScript · DataView/ArrayBuffer |
 | [**JSON Swiss Army Knife**](https://github.com/vineeththomasalex/json-swiss-army-knife) | Format, validate, diff, convert (JSON↔YAML↔CSV), and generate TypeScript interfaces from JSON | React · TypeScript · js-yaml |
 | [**CRON Visualizer**](https://github.com/vineeththomasalex/cron-visualizer) | Parse cron expressions into plain English, see next runs, and visualize schedules on a calendar | React · TypeScript · Custom Parser |
